@@ -1,0 +1,13 @@
+﻿data/
+*.parquet
+*.crc
+airflow.db
+airflow/logs/
+logs/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+.vscode/
+.idea/

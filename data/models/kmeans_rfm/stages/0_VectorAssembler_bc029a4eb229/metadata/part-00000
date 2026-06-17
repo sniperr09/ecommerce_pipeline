@@ -1,1 +1,0 @@
-{"class":"org.apache.spark.ml.feature.VectorAssembler","timestamp":1781525293794,"sparkVersion":"3.5.1","uid":"VectorAssembler_bc029a4eb229","paramMap":{"outputCol":"features_raw","inputCols":["Recency","Frequency","Monetary"]},"defaultParamMap":{"handleInvalid":"error","outputCol":"VectorAssembler_bc029a4eb229__output"}}
